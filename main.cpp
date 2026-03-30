@@ -6,7 +6,7 @@ int main(){
 
     double Ra = 2;
 
-    cout << "введите радиус круга" << endl;
+    cout << "введите радиус круга: " << endl;
     cin >> Ra;
 
     double S_Ar = circle_area(Ra);
